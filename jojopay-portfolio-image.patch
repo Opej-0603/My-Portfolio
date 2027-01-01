@@ -1,0 +1,42 @@
+diff --git a/app/page.tsx b/app/page.tsx
+--- a/app/page.tsx
++++ b/app/page.tsx
+@@ -374,13 +374,15 @@
+             {/* Project 4 */}
+             <div className="col-lg-6 mb-4">
+               <div className="project-card">
+-                <div
++                <img
+                   className="project-image"
+-                  style={{
+-                    background:
+-                      'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
+-                  }}
+-                ></div>
++                  src="/images/jojopay-image.jpg"
++                  alt="JojoPay e-commerce platform preview"
++                  style={{
++                    display: 'block',
++                    width: '100%',
++                    height: '220px',
++                    objectFit: 'cover',
++                  }}
++                />
+                 <div className="project-content">
+-                  <h4 className="project-title">E-commerce Store</h4>
++                  <h4 className="project-title">JojoPay E-commerce Platform</h4>
+                   <p className="project-description">
+-                    Full-stack e-commerce platform with product catalog,
+-                    shopping cart, and checkout functionality. Includes
+-                    inventory management and order tracking.
++                    A full-stack marketplace with dedicated buyer, seller, and
++                    admin experiences, product management, shopping cart, and
++                    checkout functionality.
+                   </p>
+                   <div className="project-tech mb-3">
+                     <span className="tech-badge">Node.js</span>
+                     <span className="tech-badge">Express</span>
+-                    <span className="tech-badge">Database</span>
++                    <span className="tech-badge">React</span>
++                    <span className="tech-badge">Database</span>
+                   </div>

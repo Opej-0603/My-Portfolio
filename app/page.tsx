@@ -394,16 +394,19 @@ export default function Home() {
             {/* Project 4 */}
             <div className="col-lg-6 mb-4">
               <div className="project-card">
-                <div
-                  className="project-image"
-                  style={{
-                    background:
-                      'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
-                  }}
-                ></div>
+              <img
+                className="project-image"
+                src="../asset/Jojopay-image.jpg"
+                alt="JojoPay e-commerce platform preview"
+                style={{
+                  display: 'block',
+                  width: '100%',
+                  height: '220px',
+                  objectFit: 'cover',
+                }}
+              />    
                 <div className="project-content">
-                  <h4 className="project-title">E-commerce Store</h4>
-                  <p className="project-description">
+<h4 className="project-title">JojoPay E-commerce Platform</h4>                  <p className="project-description">
                     Full-stack e-commerce platform with product catalog,
                     shopping cart, and checkout functionality. Includes
                     inventory management and order tracking.
@@ -543,7 +546,8 @@ export default function Home() {
           </div>
           <hr className="bg-secondary opacity-25" />
           <div className="text-center text-muted">
-            <p>&copy; 2024 Opeyemi Oyediran. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Opeyemi Oyediran. All rights reserved.
+          </p>         
           </div>
         </div>
       </footer>
